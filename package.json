@@ -70,7 +70,7 @@
     "typescript": "5.7.3",
     "typescript-eslint": "8.24.1",
     "vitest": "3.0.6",
-    "vitest-stylelint-utils": "^1.1.0"
+    "vitest-stylelint-utils": "1.1.0"
   },
   "peerDependencies": {
     "stylelint": "^16.0.0"
